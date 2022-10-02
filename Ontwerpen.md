@@ -1,8 +1,8 @@
 ## Figma ontwerpen
-![Home](https://user-images.githubusercontent.com/69635977/193461580-6c737b84-e321-4b43-b09b-7d373468c80d.png)
+![Home](https://user-images.githubusercontent.com/69635977/193473574-2eb9363e-aeec-4a0b-96f8-9944aaad3eda.png)
 
-![Detail](https://user-images.githubusercontent.com/69635977/193461588-e3df4f73-2a91-4495-8c70-a6751888a6ef.png)
+![Detail](https://user-images.githubusercontent.com/69635977/193473575-af79dc57-0c99-44b8-b8fd-9cd275434dae.png)
 
-![Darkmode Detail](https://user-images.githubusercontent.com/69635977/193461583-20cec143-393f-404a-9b83-f10657cd2837.png)
+![Darkmode Home](https://user-images.githubusercontent.com/69635977/193473577-744bc548-17df-4a59-b044-79dd525c93d7.png)
 
-![Darkmode Home](https://user-images.githubusercontent.com/69635977/193461587-a1e841c3-b962-4dba-bd24-2ff5fc90b3b7.png)
+![Darkmode Detail](https://user-images.githubusercontent.com/69635977/193473578-4c412740-762e-4179-8f8c-3c342a442857.png)
